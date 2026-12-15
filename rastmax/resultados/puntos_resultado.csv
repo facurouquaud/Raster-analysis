@@ -1,0 +1,6 @@
+punto,n_stacks,N_medio,N_std,sigma_medio,sigma_std,sigma_sobre_CRB_medio,stacks
+1,3,275.777,46.301,10.209,1.517,1.183,021126/RASTMAX_L600nm_dwt3ms2.msr - NI PCIe6353 #0 {7}.tif | 021126/RASTMAX_L600nm_dwt3ms4.msr - NI PCIe6353 #0 {7}.tif | 021126/RASTMAX_L600nm_dwt3ms3.msr - NI PCIe6353 #0 {7}.tif
+2,3,595.202,43.438,7.317,1.037,1.269,301026/RASTMAX_L600nm_dwt10ms15.msr - NI PCIe6353 #0 {7}.tif | 301026/RASTMAX_L600nm_dwt10ms14.msr - NI PCIe6353 #0 {7}.tif | 301026/RASTMAX_L600nm_dwt10ms16.msr - NI PCIe6353 #0 {7}.tif
+3,3,1010.490,81.486,5.626,1.329,1.261,301026/RASTMAX_L600nm_dwt10ms3.msr - NI PCIe6353 #0 {7}.tif | 021126/RASTMAX_L600nm_dwt12ms1.msr - NI PCIe6353 #0 {7}.tif | 021126/RASTMAX_L600nm_dwt12ms3.msr - NI PCIe6353 #0 {7}.tif
+4,3,1549.613,210.533,4.476,0.625,1.303,301026/RASTMAX_L600nm_dwt10ms.msr - NI PCIe6353 #0 {7}.tif | 021126/RASTMAX_L600nm_dwt17ms1msr.msr - NI PCIe6353 #0 {7}.tif | 261026/RASTMAX_L600nm_dwt6ms_3.msr - NI PCIe6353 #0 {7}.tif
+5,3,2825.845,726.853,3.310,0.732,1.260,301026/RASTMAX_L600nm_dwt10ms12.msr - NI PCIe6353 #0 {7}.tif | 301026/RASTMAX_L600nm_dwt10ms8.msr - NI PCIe6353 #0 {7}.tif | 301026/RASTMAX_L600nm_dwt10ms9.msr - NI PCIe6353 #0 {7}.tif

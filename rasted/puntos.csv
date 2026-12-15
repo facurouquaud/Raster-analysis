@@ -1,0 +1,13 @@
+punto,rango_N,fecha,archivo
+1,160-250,191126,RASTED_L150nm_dwt1ms_7_6x6.msr - NI PCIe6353 #0 {0}.tif
+1,160-250,191126,RASTED_L150nm_dwt1ms_5_6x6.msr - NI PCIe6353 #0 {0}.tif
+1,160-250,191126,RASTED_L150nm_dwt1ms_4_6x6.msr - NI PCIe6353 #0 {0}.tif
+2,250-400,191126,RASTED_L150nm_dwt3ms_3_6x6.msr - NI PCIe6353 #0 {0}.tif
+2,250-400,191126,RASTED_L150nm_dwt3ms_11_6x6.msr - NI PCIe6353 #0 {0}.tif
+2,250-400,181126,RASTED_L150nm_dwt5ms_7_6x6.msr - NI PCIe6353 #0 {0}.tif
+3,400-650,191126,RASTED_L150nm_dwt3ms_8_6x6.msr - NI PCIe6353 #0 {0}.tif
+3,400-650,181126,RASTED_L150nm_dwt5ms_6_6x6.msr - NI PCIe6353 #0 {0}.tif
+3,400-650,181126,RASTED_L150nm_dwt5ms_1_6x6.msr - NI PCIe6353 #0 {0}.tif
+4,550-1000,181126,RASTED_L150nm_dwt5ms_3_6x6.msr - NI PCIe6353 #0 {0}.tif
+4,550-1000,201126,RASTED_L150nm_dwt6ms_10_6x6.msr - NI PCIe6353 #0 {0}.tif
+4,550-1000,131126,RASTED_L150nm_dwt6ms_pot_2_6x6.msr - NI PCIe6353 #0 {0}.tif
