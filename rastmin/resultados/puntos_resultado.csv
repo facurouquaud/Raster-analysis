@@ -1,6 +1,0 @@
-punto,n_stacks,N_medio,N_std,sigma_medio,sigma_std,sigma_sobre_CRB_medio,stacks
-1,3,298.296,53.933,2.922,0.147,1.102,mediciones_feas/N250_B_RASTMIN_L100nm_dwt10ms_6x6_uW.msr | mediciones_feas/N300_B_RASTMIN_L100nm_dwt10ms_6x6_uW.msr | mediciones_feas/N300_A_RASTMIN_L100nm_dwt3ms_6x6_uW.msr
-2,3,581.210,83.090,3.366,0.234,1.795,mediciones_feas/N550_C_RASTMIN_L100nm_dwt15ms_6x6_70uW.msr | mediciones_feas/N500_B_RASTMIN_L100nm_dwt10ms_6x6_uW.msr | mediciones_feas/N600_D_RASTMIN_L100nm_dwt6ms_6x6_uW.msr
-3,3,845.802,124.743,2.275,0.271,1.367,mediciones_feas/N700_A_RASTMIN_L100nm_dwt6ms_6x6_uW.msr | mediciones_feas/N1000_C_RASTMIN_L100nm_dwt15ms_6x6_70uW.msr | mediciones_feas/N800_B_RASTMIN_L100nm_dwt10ms_6x6_uW.msr
-4,3,1332.309,71.388,2.072,0.168,1.610,mediciones_feas/N1200_A_RASTMIN_L100nm_dwt9ms_6x6_uW.msr | mediciones_feas/N1200_D_RASTMIN_L100nm_dwt15ms_6x6_uW.msr | mediciones_feas/N1500_A_RASTMIN_L100nm_dwt9ms_6x6_70uW.msr
-5,3,2710.296,509.302,1.437,0.254,1.549,mediciones_feas/N3000_A_RASTMIN_L100nm_dwt18ms_6x6_70uW.msr | mediciones_feas/N3000_B_RASTMIN_L100nm_dwt10ms_6x6_uW.msr | mediciones_feas/N3000_E_RASTMIN_L100nm_dwt25ms_6x6_70uW.msr
